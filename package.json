@@ -1,0 +1,19 @@
+{
+  "name": "ranjit-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ranjit Darade — Digital Marketing, SEO, Performance Marketing and Website Development portfolio.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check script.js && node --check projects.js",
+    "lint": "node --check server.js && node --check script.js && node --check projects.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
